@@ -1,0 +1,24 @@
+# macOS and editors
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+
+# Local snapshots and project notes
+/Версии/
+/Документы/
+/Povtor-portable.html
+
+# Generated files and local configuration
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal

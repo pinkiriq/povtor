@@ -1,0 +1,2813 @@
+[
+  {
+    "id": "db-row-1",
+    "name_ru": "Тяга гантели одной рукой",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отмечай опору и угол корпуса. Сохраняй одинаковое положение корпуса при сравнении сторон. Вводи вес для одной стороны.",
+    "aliases": "тяга в наклоне",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "bench-press",
+    "name_ru": "Жим штанги лёжа",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Учитывай гриф. Жим с паузой можно вести отдельным вариантом. Указывай общий рабочий вес.",
+    "aliases": "жим лежа bench press",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting"
+    ]
+  },
+  {
+    "id": "squat",
+    "name_ru": "Присед со штангой",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "В заметке укажи глубину и положение грифа, чтобы сравнивать одинаковые варианты. Указывай общий рабочий вес.",
+    "aliases": "приседания squat",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting",
+      "weightlifting",
+      "streetlifting",
+      "kettlebell",
+      "crossfit",
+      "strongman"
+    ]
+  },
+  {
+    "id": "pronation-hold",
+    "name_ru": "Удержание на пронацию",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Ремень и груз",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отсчёт начинается, когда груз перестаёт касаться опоры. Запиши длительность для каждой руки. Вводи вес для одной стороны.",
+    "aliases": "статическая пронация",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "front-tuck",
+    "name_ru": "Передний вис · группировка",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Считай время удержания группировки. Для полного виса используется другая карточка.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "pull-weighted",
+    "name_ru": "Подтягивания с отягощением",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник и пояс",
+    "tracking": "extra_weight_reps",
+    "unilateral": false,
+    "load_basis": "additional",
+    "logging_note_ru": "Запиши только массу дополнительного отягощения. В поле «+ кг» укажи только добавленный вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "bodybuilding",
+      "streetlifting"
+    ]
+  },
+  {
+    "id": "cable-cup",
+    "name_ru": "Сгибание кисти на блоке",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохраняй в заметке диаметр рукояти и высоту блока. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling",
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "dips",
+    "name_ru": "Отжимания на брусьях",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Брусья",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Считай повторы без дополнительной нагрузки.",
+    "aliases": "dips",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "bodybuilding",
+      "streetlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "bench-paused",
+    "name_ru": "Жим штанги с паузой",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Зафиксируй длительность паузы на груди в заметке. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting"
+    ]
+  },
+  {
+    "id": "incline-bb",
+    "name_ru": "Жим штанги на наклонной скамье",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Укажи наклон скамьи. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "bench-db",
+    "name_ru": "Жим гантелей лёжа",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Сравнивай подходы при одинаковой амплитуде. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "bench-db-1",
+    "name_ru": "Жим гантели одной рукой лёжа",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Для каждой стороны сохрани положение скамьи. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "incline-db",
+    "name_ru": "Жим гантелей на наклонной скамье",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Запиши угол скамьи. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "press-machine",
+    "name_ru": "Жим от груди в тренажёре",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши номер тренажёра и настройку сиденья. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "press-machine-1",
+    "name_ru": "Жим от груди одной рукой в тренажёре",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Используй вес одной стороны независимого рычага. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "fly-db",
+    "name_ru": "Разведение гантелей лёжа",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Отмечай угол скамьи. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "fly-cable",
+    "name_ru": "Сведение рук в кроссовере",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Парные блоки",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Сохрани высоту блоков. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "fly-cable-1",
+    "name_ru": "Сведение одной рукой в кроссовере",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Запиши высоту блока и положение корпуса. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "pec-deck",
+    "name_ru": "Сведение рук в «бабочке»",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Сохраняй настройку сиденья и положение рычагов. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "row-bb",
+    "name_ru": "Тяга штанги в наклоне",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Укажи тип хвата и наклон корпуса. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting"
+    ]
+  },
+  {
+    "id": "row-t",
+    "name_ru": "Тяга Т-грифа с упором грудью",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Укажи рукоять и вес загруженных дисков. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "row-seated",
+    "name_ru": "Тяга горизонтального блока сидя",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Сохрани тип рукояти. Указывай общий рабочий вес.",
+    "aliases": "гребля",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "row-seated-1",
+    "name_ru": "Тяга горизонтального блока одной рукой",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Тяни рукоять по одинаковой траектории для каждой стороны. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "row-machine-1",
+    "name_ru": "Рычажная тяга одной рукой",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Укажи массу дисков на рабочем рычаге. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "pulldown",
+    "name_ru": "Тяга верхнего блока к груди",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Сохраняй ширину хвата. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "pulldown-1",
+    "name_ru": "Тяга верхнего блока одной рукой",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохраняй точку крепления и положение опоры. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "pullover",
+    "name_ru": "Пуловер на верхнем блоке",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Укажи прямую или канатную рукоять. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "pullover-1",
+    "name_ru": "Пуловер на блоке одной рукой",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Запиши положение блока. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "shrugs",
+    "name_ru": "Шраги с гантелями",
+    "primary_muscle_ru": "Трапеции",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Отметь использование лямок. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "strongman"
+    ]
+  },
+  {
+    "id": "deadlift",
+    "name_ru": "Становая тяга классическая",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Отметь высоту старта и использование лямок. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting",
+      "crossfit",
+      "strongman"
+    ]
+  },
+  {
+    "id": "sumo",
+    "name_ru": "Становая тяга сумо",
+    "primary_muscle_ru": "Ягодицы",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Сохраняй ширину постановки стоп. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting"
+    ]
+  },
+  {
+    "id": "rdl",
+    "name_ru": "Румынская тяга со штангой",
+    "primary_muscle_ru": "Задняя поверхность бедра",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Отмечай нижнюю точку движения. Указывай общий рабочий вес.",
+    "aliases": "румынка",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting",
+      "weightlifting"
+    ]
+  },
+  {
+    "id": "rdl-1",
+    "name_ru": "Румынская тяга на одной ноге",
+    "primary_muscle_ru": "Задняя поверхность бедра",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сторона обозначает опорную ногу. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "back-extension",
+    "name_ru": "Гиперэкстензия",
+    "primary_muscle_ru": "Разгибатели спины",
+    "equipment_ru": "Скамья",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Запиши угол скамьи.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "calisthenics",
+      "powerlifting"
+    ]
+  },
+  {
+    "id": "back-extension-load",
+    "name_ru": "Гиперэкстензия с отягощением",
+    "primary_muscle_ru": "Разгибатели спины",
+    "equipment_ru": "Скамья и диск",
+    "tracking": "extra_weight_reps",
+    "unilateral": false,
+    "load_basis": "additional",
+    "logging_note_ru": "Укажи положение отягощения. В поле «+ кг» укажи только добавленный вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting"
+    ]
+  },
+  {
+    "id": "ohp",
+    "name_ru": "Жим штанги стоя",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Учитывай только повторения без толчка ногами. Указывай общий рабочий вес.",
+    "aliases": "армейский жим",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "weightlifting",
+      "kettlebell",
+      "crossfit",
+      "strongman"
+    ]
+  },
+  {
+    "id": "ohp-db",
+    "name_ru": "Жим гантелей сидя",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Сохрани угол спинки. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "ohp-db-1",
+    "name_ru": "Жим гантели одной рукой сидя",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Фиксируй вариант с опорой или без опоры. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "lateral",
+    "name_ru": "Подъём гантелей в стороны",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Сравнивай повторы до одной высоты. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "lateral-db-1",
+    "name_ru": "Подъём гантели в сторону одной рукой",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отметь положение корпуса. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "lateral-cable-1",
+    "name_ru": "Отведение руки в сторону на блоке",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохрани высоту ролика. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "rear-fly",
+    "name_ru": "Обратная «бабочка»",
+    "primary_muscle_ru": "Задние дельты",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши уровень сиденья. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "rear-fly-1",
+    "name_ru": "Отведение руки назад на блоке",
+    "primary_muscle_ru": "Задние дельты",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохрани высоту ролика. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "face-pull",
+    "name_ru": "Тяга каната к лицу",
+    "primary_muscle_ru": "Задние дельты",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши высоту блока. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "curl-bb",
+    "name_ru": "Сгибание рук со штангой",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Учитывай вес грифа. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "curl-ez",
+    "name_ru": "Сгибание рук с EZ-грифом",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "EZ-гриф",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Укажи вес грифа и место хвата. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "curl-db",
+    "name_ru": "Сгибание рук с гантелями стоя",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Один одновременный подъём обеих гантелей считается одним повтором. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "curl-db-1",
+    "name_ru": "Сгибание руки с гантелью",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Считай повторы на каждую руку. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "curl-hammer-1",
+    "name_ru": "Молотковые сгибания одной рукой",
+    "primary_muscle_ru": "Плечевая мышца",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сравнивай повторы с нейтральным хватом. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "curl-incline-1",
+    "name_ru": "Сгибание руки на наклонной скамье",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Укажи угол спинки. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "preacher-1",
+    "name_ru": "Сгибание одной рукой на скамье Скотта",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохраняй высоту опоры. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "curl-cable-1",
+    "name_ru": "Сгибание одной рукой с нижнего блока",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отмечай расположение относительно блока. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "close-grip",
+    "name_ru": "Жим штанги узким хватом",
+    "primary_muscle_ru": "Трицепс",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Сохраняй ширину хвата. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting"
+    ]
+  },
+  {
+    "id": "skull-ez",
+    "name_ru": "Французский жим лёжа",
+    "primary_muscle_ru": "Трицепс",
+    "equipment_ru": "EZ-гриф",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши вариант грифа. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "triceps-rope",
+    "name_ru": "Разгибание рук на блоке с канатом",
+    "primary_muscle_ru": "Трицепс",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Сохраняй тип рукояти. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "triceps-push-1",
+    "name_ru": "Разгибание одной руки на блоке",
+    "primary_muscle_ru": "Трицепс",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохраняй положение локтя. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "triceps-over-1",
+    "name_ru": "Разгибание одной руки из-за головы",
+    "primary_muscle_ru": "Трицепс",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отметь положение корпуса. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "front-squat",
+    "name_ru": "Фронтальный присед",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши вариант удержания грифа. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "powerlifting",
+      "weightlifting",
+      "kettlebell",
+      "crossfit",
+      "strongman"
+    ]
+  },
+  {
+    "id": "hack-squat",
+    "name_ru": "Гакк-присед",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Учитывай вес дисков без платформы. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "leg-press",
+    "name_ru": "Жим ногами",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Для платформы записывай только массу дисков. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "leg-press-1",
+    "name_ru": "Жим одной ногой",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Укажи тренажёр и положение стопы. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "leg-ext",
+    "name_ru": "Разгибание ног сидя",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши номер положения валика. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "leg-ext-1",
+    "name_ru": "Разгибание одной ноги сидя",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отмечай рабочую ногу. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "leg-curl",
+    "name_ru": "Сгибание ног лёжа",
+    "primary_muscle_ru": "Задняя поверхность бедра",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши настройку валика. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "leg-curl-1",
+    "name_ru": "Сгибание одной ноги лёжа",
+    "primary_muscle_ru": "Задняя поверхность бедра",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отмечай рабочую ногу. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "split-squat",
+    "name_ru": "Болгарский сплит-присед с гантелями",
+    "primary_muscle_ru": "Ягодицы",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "combined",
+    "logging_note_ru": "Сторона относится к передней ноге. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "lunge",
+    "name_ru": "Выпады назад с гантелями",
+    "primary_muscle_ru": "Ягодицы",
+    "equipment_ru": "Гантели",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "combined",
+    "logging_note_ru": "Сторона относится к ноге, оставшейся спереди. В поле веса укажи сумму обеих сторон.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "hip-thrust",
+    "name_ru": "Ягодичный мост со штангой",
+    "primary_muscle_ru": "Ягодицы",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши высоту опоры. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "hip-abd",
+    "name_ru": "Разведение ног в тренажёре",
+    "primary_muscle_ru": "Ягодицы",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши наклон спинки. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "kickback",
+    "name_ru": "Отведение ноги назад в кроссовере",
+    "primary_muscle_ru": "Ягодицы",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отмечай ногу с манжетой. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "hip-add",
+    "name_ru": "Сведение ног в тренажёре",
+    "primary_muscle_ru": "Приводящие мышцы",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Укажи исходное положение рычагов. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "calves",
+    "name_ru": "Подъём на носки стоя",
+    "primary_muscle_ru": "Икры",
+    "equipment_ru": "Тренажёр",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Отмечай тренажёр и высоту опоры. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "calves-1",
+    "name_ru": "Подъём на носок одной ноги с гантелью",
+    "primary_muscle_ru": "Икры",
+    "equipment_ru": "Гантель",
+    "tracking": "extra_weight_reps",
+    "unilateral": true,
+    "load_basis": "additional",
+    "logging_note_ru": "Сторона обозначает опорную ногу. В поле «+ кг» укажи только добавленный вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "crunch-cable",
+    "name_ru": "Скручивания на верхнем блоке",
+    "primary_muscle_ru": "Пресс",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши тип рукояти. Указывай общий рабочий вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "pallof",
+    "name_ru": "Жим Паллофа на блоке",
+    "primary_muscle_ru": "Кор",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сторона указывает, с какой стороны расположен блок. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": true,
+    "disciplines": [
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "pronation-strap",
+    "name_ru": "Пронация с ремнём через большой палец",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Ремень и груз",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохрани схему продевания ремня и положение локтя. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "pronation-cable",
+    "name_ru": "Пронация на блоке",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Блок и ремень",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Укажи высоту блока и точку приложения нагрузки. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "pronation-cable-hold",
+    "name_ru": "Статическая пронация на блоке",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Блок и ремень",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Запиши положение предплечья для повторного теста. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "supination",
+    "name_ru": "Супинация с ремнём",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Ремень и груз",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сопоставляй одинаковые углы начала и конца движения. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "supination-block",
+    "name_ru": "Супинация на блоке",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Блок и ремень",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохрани направление троса. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "supination-hold",
+    "name_ru": "Удержание на супинацию",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Блок и ремень",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сохрани угол в локте. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "riser",
+    "name_ru": "Подъём на лучевое отведение кисти (райзинг)",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Ремень и груз",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Зафиксируй положение ремня на кисти. Вводи вес для одной стороны.",
+    "aliases": "rising райзер",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "riser-hold",
+    "name_ru": "Статический райзинг",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Ремень и груз",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сравнивай время при одинаковом весе и положении ремня. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "cup-db",
+    "name_ru": "Сгибание кисти с гантелью",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Укажи опору предплечья. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling",
+      "bodybuilding",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "cup-wrench",
+    "name_ru": "Сгибание кисти с Wrist Wrench",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Вращающаяся рукоять",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отмечай диаметр рукояти и направление намотки. Вводи вес для одной стороны.",
+    "aliases": "каппинг cupping",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "cup-spinner",
+    "name_ru": "Сгибание кисти с мультиспиннером",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Мультиспиннер",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Запиши, на какие пальцы приходится нагрузка. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "cup-hold",
+    "name_ru": "Статическое удержание согнутой кисти",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Блок",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Зафиксируй диаметр рукояти и угол кисти. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "wrist-ext",
+    "name_ru": "Разгибание кисти с гантелью",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Отметь положение предплечья на опоре. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "finger-curl",
+    "name_ru": "Сгибание пальцев на блоке",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Запиши диаметр и тип рукояти. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "pinch",
+    "name_ru": "Щипковое удержание дисков",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Диски",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сравнивай диски одной толщины и фактуры. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling",
+      "strongman",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "rolling",
+    "name_ru": "Удержание вращающейся рукояти",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Вращающаяся рукоять",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Запиши диаметр и массу оснастки. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling",
+      "strongman",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "back-pressure",
+    "name_ru": "Тяга на себя на блоке (бэкпрешер)",
+    "primary_muscle_ru": "Сгибатели локтя",
+    "equipment_ru": "Блок и ремень",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Укажи высоту троса относительно стола. Вводи вес для одной стороны.",
+    "aliases": "back pressure",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "back-pressure-hold",
+    "name_ru": "Статическая тяга на себя",
+    "primary_muscle_ru": "Сгибатели локтя",
+    "equipment_ru": "Блок и ремень",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сравнивай результаты при одинаковом угле в локте. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "hammer-hold",
+    "name_ru": "Удержание гантели нейтральным хватом",
+    "primary_muscle_ru": "Сгибатели локтя",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_seconds",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Укажи угол в локте и тип опоры. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "reverse-curl",
+    "name_ru": "Сгибание руки обратным хватом на блоке",
+    "primary_muscle_ru": "Предплечья",
+    "equipment_ru": "Блок",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Запиши тип прямой рукояти. Вводи вес для одной стороны.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "armwrestling",
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "pull",
+    "name_ru": "Подтягивания прямым хватом",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Сравнивай повторы с одинаковой амплитудой.",
+    "aliases": "pull up",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "bodybuilding",
+      "streetlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "chin",
+    "name_ru": "Подтягивания обратным хватом",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Укажи ширину хвата.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "bodybuilding",
+      "streetlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "neutral-pull",
+    "name_ru": "Подтягивания параллельным хватом",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Параллельные рукояти",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Сохрани расстояние между рукоятями.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "wide-pull",
+    "name_ru": "Подтягивания широким хватом",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Укажи ширину хвата.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "archer",
+    "name_ru": "Подтягивания лучника",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Сторона соответствует сгибающейся руке.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "pull-1",
+    "name_ru": "Подтягивание на одной руке",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Отдельно учитывай только повторы без вспомогательной опоры.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "aus",
+    "name_ru": "Австралийские подтягивания",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Низкая перекладина",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Запиши высоту перекладины и положение ног.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "ring-row",
+    "name_ru": "Горизонтальные подтягивания на кольцах",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Кольца",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Сохрани высоту колец.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "muscle-up",
+    "name_ru": "Выход силой на две руки",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Укажи в заметке, использовался ли мах.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "streetlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "muscle-up-rings",
+    "name_ru": "Выход силой на кольцах",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Кольца",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Укажи тип хвата.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "dip-weighted",
+    "name_ru": "Отжимания на брусьях с отягощением",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Брусья и пояс",
+    "tracking": "extra_weight_reps",
+    "unilateral": false,
+    "load_basis": "additional",
+    "logging_note_ru": "Учитывай только дополнительную массу. В поле «+ кг» укажи только добавленный вес.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "bodybuilding",
+      "streetlifting"
+    ]
+  },
+  {
+    "id": "dip-rings",
+    "name_ru": "Отжимания на кольцах",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Кольца",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Сохрани высоту колец.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "push",
+    "name_ru": "Отжимания от пола",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Без оборудования",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Отмечай одинаковую нижнюю точку.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "push-1",
+    "name_ru": "Отжимания на одной руке",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Без оборудования",
+    "tracking": "reps",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Сохраняй ширину постановки стоп.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "push-archer",
+    "name_ru": "Отжимания лучника",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Без оборудования",
+    "tracking": "reps",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Сторона соответствует сгибающейся руке.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "diamond",
+    "name_ru": "Алмазные отжимания",
+    "primary_muscle_ru": "Трицепс",
+    "equipment_ru": "Без оборудования",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Отмечай положение кистей.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "pike",
+    "name_ru": "Отжимания уголком",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Без оборудования",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Сохраняй расстояние от стоп до ладоней.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "handstand-wall",
+    "name_ru": "Стойка на руках у стены",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Стена",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Отмечай вариант опоры о стену.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "handstand",
+    "name_ru": "Свободная стойка на руках",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Без оборудования",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Записывай длительность одной попытки без опоры.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "hang",
+    "name_ru": "Вис на перекладине",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Турник",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Отметь хват и диаметр перекладины.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "hang-1",
+    "name_ru": "Вис на одной руке",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Турник",
+    "tracking": "seconds",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Засекай каждую руку отдельно.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "towel",
+    "name_ru": "Вис на полотенце",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Турник и полотенце",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Сохрани толщину полотенца.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "front-advanced",
+    "name_ru": "Передний вис · раскрытая группировка",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Записывай время одной фиксированной позиции.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "front-straddle",
+    "name_ru": "Передний вис · ноги врозь",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Отметь ширину разведения ног.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "front-full",
+    "name_ru": "Передний вис · полный",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Записывай длительность одного непрерывного удержания.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "back-lever",
+    "name_ru": "Задний вис · полный",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Отмечай хват.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "tuck-planche",
+    "name_ru": "Горизонт · группировка",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Паралетсы",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Укажи высоту опор.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "full-planche",
+    "name_ru": "Горизонт · полный",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Паралетсы",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Время одной попытки без опоры ног.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "lsit",
+    "name_ru": "Уголок на брусьях",
+    "primary_muscle_ru": "Пресс",
+    "equipment_ru": "Брусья",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Запиши время удержания прямых ног.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "hang-raises",
+    "name_ru": "Подъём прямых ног в висе",
+    "primary_muscle_ru": "Пресс",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Отметь верхнюю точку движения.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "knee-raises",
+    "name_ru": "Подъём коленей в висе",
+    "primary_muscle_ru": "Пресс",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Сравнивай повторения до одной высоты.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "plank",
+    "name_ru": "Планка на предплечьях",
+    "primary_muscle_ru": "Кор",
+    "equipment_ru": "Без оборудования",
+    "tracking": "seconds",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Фиксируй длительность отдельного подхода.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "side-plank",
+    "name_ru": "Боковая планка",
+    "primary_muscle_ru": "Кор",
+    "equipment_ru": "Без оборудования",
+    "tracking": "seconds",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Сторона соответствует опорному предплечью.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "squat-air",
+    "name_ru": "Приседания без веса",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Без оборудования",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Запиши глубину приседа.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "pistol",
+    "name_ru": "Приседания на одной ноге (пистолетик)",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Без оборудования",
+    "tracking": "reps",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Отмечай опорную ногу и наличие поддержки.",
+    "aliases": "",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "calisthenics",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "snatch",
+    "name_ru": "Рывок штанги",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши общий вес со штангой. Для рывка с виса выбери другую карточку.",
+    "aliases": "snatch",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "weightlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "clean-jerk",
+    "name_ru": "Толчок штанги с помоста",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Одно взятие на грудь и последующий толчок составляют один повтор.",
+    "aliases": "clean and jerk",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "weightlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "clean",
+    "name_ru": "Взятие штанги на грудь в сед",
+    "primary_muscle_ru": "Ноги",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши только взятия со стартом от пола.",
+    "aliases": "squat clean",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "weightlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "power-clean",
+    "name_ru": "Взятие штанги на грудь в стойку",
+    "primary_muscle_ru": "Ноги",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Считай отдельно от взятия в полный сед.",
+    "aliases": "power clean",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "weightlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "hang-snatch",
+    "name_ru": "Рывок штанги с виса",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "В заметке укажи высоту старта.",
+    "aliases": "hang snatch",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "weightlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "split-jerk",
+    "name_ru": "Толчок штанги со стоек в ножницы",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Считай только толчки от груди. Запиши ведущую ногу.",
+    "aliases": "split jerk",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "weightlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "overhead-squat",
+    "name_ru": "Присед со штангой над головой",
+    "primary_muscle_ru": "Квадрицепсы",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Учитывай общий вес вместе с грифом.",
+    "aliases": "overhead squat",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "weightlifting",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "thruster",
+    "name_ru": "Трастер со штангой",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Штанга",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Считай присед с последующим выбросом как один повтор.",
+    "aliases": "thruster выбросы",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "crossfit"
+    ]
+  },
+  {
+    "id": "burpee",
+    "name_ru": "Бёрпи",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Без оборудования",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Укажи вариант завершения повтора в заметке.",
+    "aliases": "burpee бурпи берпи",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "crossfit"
+    ]
+  },
+  {
+    "id": "box-jump",
+    "name_ru": "Запрыгивания на тумбу",
+    "primary_muscle_ru": "Ноги",
+    "equipment_ru": "Тумба",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Сравнивай результаты на тумбах одной высоты.",
+    "aliases": "box jump",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "crossfit"
+    ]
+  },
+  {
+    "id": "double-under",
+    "name_ru": "Двойные прыжки на скакалке",
+    "primary_muscle_ru": "Икры",
+    "equipment_ru": "Скакалка",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Один успешный прыжок с двумя оборотами считается одним повтором.",
+    "aliases": "double unders",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "crossfit"
+    ]
+  },
+  {
+    "id": "wall-ball",
+    "name_ru": "Бросок медбола в мишень из приседа",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Медбол",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Введи массу мяча. Высоту цели сохрани в заметке.",
+    "aliases": "wall ball",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "crossfit"
+    ]
+  },
+  {
+    "id": "toes-bar",
+    "name_ru": "Касание перекладины носками в висе",
+    "primary_muscle_ru": "Пресс",
+    "equipment_ru": "Турник",
+    "tracking": "reps",
+    "unilateral": false,
+    "load_basis": "none",
+    "logging_note_ru": "Отметь вариант с раскачкой или без неё.",
+    "aliases": "toes to bar",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "crossfit",
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "db-snatch",
+    "name_ru": "Рывок гантели одной рукой",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Гантель",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Записывай повторы отдельно для каждой руки. Общий счёт раздели по сторонам.",
+    "aliases": "dumbbell snatch",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "crossfit"
+    ]
+  },
+  {
+    "id": "kb-snatch",
+    "name_ru": "Рывок гири одной рукой",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Гиря",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Указывай повторы для каждой руки и длительность серии в заметке.",
+    "aliases": "kettlebell snatch",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "kettlebell",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "kb-jerk",
+    "name_ru": "Толчок двух гирь",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Гири",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Запиши сумму масс двух гирь. Одновременный толчок считается одним повтором.",
+    "aliases": "kettlebell jerk",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "kettlebell"
+    ]
+  },
+  {
+    "id": "kb-long",
+    "name_ru": "Толчок двух гирь по длинному циклу",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Гири",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Запиши суммарный вес. Засчитывай полный цикл за одно повторение.",
+    "aliases": "long cycle",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "kettlebell"
+    ]
+  },
+  {
+    "id": "kb-clean",
+    "name_ru": "Подъём гири на грудь одной рукой",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Гиря",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Считай взятия по каждой стороне отдельно.",
+    "aliases": "kettlebell clean",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "kettlebell",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "kb-swing",
+    "name_ru": "Махи гирей двумя руками",
+    "primary_muscle_ru": "Ягодицы",
+    "equipment_ru": "Гиря",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Введи вес одной гири и отметь высоту маха.",
+    "aliases": "swing свинг",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "kettlebell",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "kb-jerk-1",
+    "name_ru": "Толчок гири одной рукой",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Гиря",
+    "tracking": "weight_reps",
+    "unilateral": true,
+    "load_basis": "per_side",
+    "logging_note_ru": "Сторона обозначает руку, в которой находится гиря.",
+    "aliases": "one arm jerk",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "kettlebell"
+    ]
+  },
+  {
+    "id": "log-press",
+    "name_ru": "Подъём бревна над головой",
+    "primary_muscle_ru": "Плечи",
+    "equipment_ru": "Бревно",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Укажи общий вес снаряда и вариант старта.",
+    "aliases": "log lift",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "strongman"
+    ]
+  },
+  {
+    "id": "atlas-stone",
+    "name_ru": "Подъём камня Атласа на платформу",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Камень Атласа",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Высоту платформы запиши в заметке.",
+    "aliases": "atlas stones",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "strongman"
+    ]
+  },
+  {
+    "id": "sandbag-shoulder",
+    "name_ru": "Подъём мешка на плечо",
+    "primary_muscle_ru": "Всё тело",
+    "equipment_ru": "Сэндбэг",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Считай общее число подъёмов и массу мешка.",
+    "aliases": "sandbag to shoulder",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "strongman",
+      "crossfit"
+    ]
+  },
+  {
+    "id": "axle-deadlift",
+    "name_ru": "Становая тяга с толстым грифом",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Аксель",
+    "tracking": "weight_reps",
+    "unilateral": false,
+    "load_basis": "total",
+    "logging_note_ru": "Запиши диаметр грифа и использование лямок.",
+    "aliases": "axle deadlift",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "strongman",
+      "gripsport"
+    ]
+  },
+  {
+    "id": "gripper",
+    "name_ru": "Сжатие кистевого эспандера",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Эспандер",
+    "tracking": "reps",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Отметь модель и глубину установки. Сравнивай повторы на одном эспандере.",
+    "aliases": "gripper",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "gripsport",
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "gripper-hold",
+    "name_ru": "Удержание закрытого эспандера",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Эспандер",
+    "tracking": "seconds",
+    "unilateral": true,
+    "load_basis": "none",
+    "logging_note_ru": "Фиксируй секунды удержания на одной модели.",
+    "aliases": "gripper hold",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "gripsport",
+      "armwrestling"
+    ]
+  },
+  {
+    "id": "farmer-hold",
+    "name_ru": "Статическое удержание фермерских снарядов",
+    "primary_muscle_ru": "Хват",
+    "equipment_ru": "Фермерские рукояти",
+    "tracking": "weight_seconds",
+    "unilateral": false,
+    "load_basis": "combined",
+    "logging_note_ru": "Запиши суммарную массу двух снарядов и время удержания на месте.",
+    "aliases": "farmer hold",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "gripsport",
+      "strongman"
+    ]
+  },
+  {
+    "id": "chin-weighted",
+    "name_ru": "Подтягивания обратным хватом с весом",
+    "primary_muscle_ru": "Бицепс",
+    "equipment_ru": "Турник и пояс",
+    "tracking": "extra_weight_reps",
+    "unilateral": false,
+    "load_basis": "additional",
+    "logging_note_ru": "Введи только дополнительный вес без массы тела.",
+    "aliases": "weighted chin up",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "streetlifting",
+      "calisthenics",
+      "bodybuilding"
+    ]
+  },
+  {
+    "id": "mu-weighted",
+    "name_ru": "Выход силой на турнике с весом",
+    "primary_muscle_ru": "Спина",
+    "equipment_ru": "Турник и пояс",
+    "tracking": "extra_weight_reps",
+    "unilateral": false,
+    "load_basis": "additional",
+    "logging_note_ru": "Укажи только добавленное отягощение.",
+    "aliases": "weighted muscle up",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "streetlifting",
+      "calisthenics"
+    ]
+  },
+  {
+    "id": "dip-pause",
+    "name_ru": "Отжимания на брусьях с весом и паузой",
+    "primary_muscle_ru": "Грудь",
+    "equipment_ru": "Брусья и пояс",
+    "tracking": "extra_weight_reps",
+    "unilateral": false,
+    "load_basis": "additional",
+    "logging_note_ru": "Введи массу отягощения и запиши длительность паузы.",
+    "aliases": "paused weighted dips",
+    "technique_ru": null,
+    "video_url": null,
+    "gym": false,
+    "disciplines": [
+      "streetlifting",
+      "calisthenics"
+    ]
+  }
+]

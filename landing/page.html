@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Повтор — дневник силовых тренировок. Записывай подходы для каждой стороны, находи упражнения и отслеживай личные рекорды.">
+  <title>Повтор — дневник силовых тренировок</title>
+  <link rel="icon" href="landing/mark.svg">
+  <link rel="stylesheet" href="landing/style.css">
+  <script defer src="landing/catalog.js"></script>
+  <script defer src="landing/site.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M1 27 9 5H29L21 27H15L21 11H13L7 27Z M15 14h3l-5 13h-3z"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="wave" viewBox="0 0 28 24"><path d="M1 13h6l4-10 5 18 4-11 2 3h5"/></symbol>
+  <symbol id="bell" viewBox="0 0 32 32"><g transform="rotate(-45 16 16)"><rect x="5" y="6" width="5" height="20" rx="1.7"/><rect x="22" y="6" width="5" height="20" rx="1.7"/><path d="M10 14h12m-12 4h12M2 12v8m28-8v8"/></g></symbol>
+  <symbol id="sides" viewBox="0 0 32 32"><path d="M16 3v26M6 7h5v18H6a3 3 0 0 1-3-3V10a3 3 0 0 1 3-3Zm20 0h-5v18h5a3 3 0 0 0 3-3V10a3 3 0 0 0-3-3Z"/></symbol>
+  <symbol id="graph" viewBox="0 0 32 32"><path d="M4 28v-6m7 6V16m7 12v-8m7 8V14M3 15l9-8 6 4L28 3m-7 0h7v7"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><path d="M3 4v5h5M3 9a9.3 9.3 0 1 1 .8 8M12 7v5l3 2"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+  <symbol id="fold" viewBox="0 0 24 24"><path d="M8 4v5H3m18 0h-5V4M3 15h5v5m8 0v-5h5"/></symbol>
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-5 4 2 6-7"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+</svg>
+<a class="skip" href="#main">К содержанию</a>
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#top" aria-label="Повтор, в начало"><svg aria-hidden="true"><use href="#mark"/></svg>Повтор</a>
+    <nav id="menu" aria-label="Главное меню">
+      <a href="#features">Дневник</a><a href="#exercises">Упражнения</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="button outline" href="Повтор.html">Попробовать <svg class="diagonal" aria-hidden="true"><use href="#next"/></svg></a>
+    <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="wrap hero" aria-labelledby="headline">
+    <h1 id="headline">Каждый повтор<br>имеет вес.</h1>
+    <p class="intro">Дневник силовых тренировок с&nbsp;историей подходов, личными рекордами и&nbsp;учётом каждой стороны.</p>
+    <div class="actions">
+      <a class="button primary" href="Повтор.html">Открыть демо <svg aria-hidden="true" class=""><use href="#next"/></svg></a>
+      <a class="button explain" href="#features">Как это работает <svg aria-hidden="true" class=""><use href="#down"/></svg></a>
+    </div>
+  </section>
+  <section class="wrap workspace" id="features" aria-label="Интерактивный пример дневника">
+    <div class="dashboard">
+      <div class="toolbar">
+        <svg aria-hidden="true" class="stamp"><use href="#mark"/></svg>
+        <div class="switch" role="group" aria-label="Режим просмотра">
+          <button aria-pressed="true" data-view="log"><svg aria-hidden="true" class=""><use href="#bell"/></svg>Тренировка</button>
+          <button aria-pressed="false" data-view="growth"><svg aria-hidden="true" class=""><use href="#chart"/></svg>Прогресс</button>
+          <button aria-pressed="false" data-view="past"><svg aria-hidden="true" class=""><use href="#clock"/></svg>История</button>
+        </div>
+        <span class="demo">Пример</span>
+        <button id="enlarge" aria-label="Развернуть пример" title="Развернуть пример"><svg aria-hidden="true" class=""><use href="#expand"/></svg></button>
+      </div>
+      <div class="board">
+        <div class="workout">
+          <h2>Тяга гантели одной рукой</h2>
+          <div id="log">
+            <div class="seg" role="group" aria-label="Способ записи подхода"><button aria-pressed="false" id="same">Обе руки</button><button aria-pressed="true" id="separate">По отдельности</button></div>
+      <div class="entry"><span id="side">Левая</span><strong>20 кг</strong><div class="counter"><button aria-label="Уменьшить повторы слева"><svg aria-hidden="true"><use href="#minus"/></svg></button><span>10</span><button aria-label="Добавить повтор слева"><svg aria-hidden="true"><use href="#plus"/></svg></button></div></div>
+      <div class="entry" id="right"><span>Правая</span><strong>20 кг</strong><div class="counter"><button aria-label="Уменьшить повторы справа"><svg aria-hidden="true"><use href="#minus"/></svg></button><span>8</span><button aria-label="Добавить повтор справа"><svg aria-hidden="true"><use href="#plus"/></svg></button></div></div>
+      
+          </div>
+          <div id="growth" hidden>
+            <p>Лучшие подходы за месяц</p>
+            <div class="stat"><span>Левая рука</span><strong id="bestL"></strong></div>
+            <div class="stat"><span>Правая рука</span><strong id="bestR"></strong></div>
+          </div>
+          <div id="past" hidden>
+            <div class="recap"><span>Дата</span><span>Левая</span><span>Правая</span></div>
+            <div id="sessions"></div>
+          </div>
+        </div>
+        <div class="metrics">
+          <p>Объём за подход</p>
+          <div class="number"><output aria-live="polite">360 кг</output><span id="delta"></span></div>
+          <div class="plot">
+            <svg id="trend" viewBox="0 0 500 145" preserveAspectRatio="none" role="img" aria-label="Изменение объёма за месяц в килограммах">
+              <defs>
+                <linearGradient id="tint" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#2372ff" stop-opacity=".5"/><stop offset="1" stop-color="#195dff" stop-opacity=".01"/></linearGradient>
+                <linearGradient id="light"><stop stop-color="#3064fa"/><stop offset=".67" stop-color="#4f9bff"/><stop offset="1" stop-color="#a9edff"/></linearGradient>
+              </defs>
+              <path d="M0 16H500M0 72H500M0 128H500" stroke="#ffffff20" stroke-width="1" stroke-dasharray="3 6"/>
+              <path id="area" fill="url(#tint)" stroke="none"/>
+              <path id="line" stroke="url(#light)" stroke-width="3.3" vector-effect="non-scaling-stroke"/>
+              <circle id="point" r="5.5" cx="492" fill="white" stroke="#589aff" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="chartaxis"><span>1 дек</span><span>8 дек</span><span>15 дек</span><span>22 дек</span><span>29 дек</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <dialog id="zoom" aria-label="Пример дневника"></dialog>
+  <section class="catalog" id="exercises">
+    <div class="wrap panel">
+      <h2>160 упражнений.<br>10 дисциплин.</h2>
+      <p>Выбери дисциплину или ищи по названию, мышце и инвентарю.</p>
+      <div class="tools">
+        <label><svg aria-hidden="true"><use href="#search"/></svg><input type="search" id="query" aria-label="Поиск упражнений" placeholder="Например, тяга гантели"></label>
+        <label><select id="sport" aria-label="Дисциплина"><option value="">Все дисциплины</option></select><svg aria-hidden="true"><use href="#down"/></svg></label>
+      </div>
+      <div class="count" role="status"></div>
+      <div id="results"></div>
+      <button id="more" class="button outline">Показать ещё <svg aria-hidden="true"><use href="#down"/></svg></button>
+    </div>
+  </section>
+  <section id="faq" class="wrap split panel">
+    <h2>Частые <br>вопросы</h2>
+    <div class="questions">
+      <details id="progress"><summary>Как «Повтор» определяет рекорд?</summary><p>Дневник находит самый большой вес в выполненных подходах. Если вес совпадает, сравнивает число повторов или время удержания. Для левой и правой стороны рекорды считаются отдельно.</p></details>
+      <details><summary>Можно добавить своё упражнение?</summary><p>Да. Открой каталог в демо, выбери «Создать» и задай способ учёта. Одно упражнение можно добавить в несколько дисциплин. У него будет общая история.</p></details>
+      <details><summary>Где сохраняются мои тренировки?</summary><p>В этом браузере на этом устройстве, если разрешено локальное хранение. Синхронизации с другими устройствами пока нет. При очистке данных браузера записи можно потерять.</p></details>
+      <details><summary>Нужна ли регистрация?</summary><p>Демо открывается без аккаунта. Тренировки, графики и публикации при первом запуске показывают примеры. Другие пользователи не видят твоих записей.</p></details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap head">
+  <a class="brand" href="#top" aria-label="Повтор, в начало"><svg aria-hidden="true"><use href="#mark"/></svg>Повтор</a>
+  <a class="button primary" href="Повтор.html">Открыть демо <svg class="diagonal" aria-hidden="true"><use href="#next"/></svg></a>
+</div><div class="wrap signature" aria-hidden="true">Повтор</div></footer>
+<div class="mobileTabs" role="navigation" aria-label="Разделы дневника">
+  <a class="destination" href="Повтор.html#feed"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7.5 8h9M7.5 12h9M7.5 16h5"/></svg>Лента</a>
+  <a class="destination" href="Повтор.html#workout"><svg aria-hidden="true" viewBox="0 0 24 24"><g transform="rotate(-45 12 12)"><rect x="4" y="5" width="3.5" height="14" rx="1.25"/><rect x="16.5" y="5" width="3.5" height="14" rx="1.25"/><path d="M7.5 12h9M1.5 10v4m21-4v4"/></g></svg>Тренировка</a>
+  <a class="destination" href="Повтор.html#exercises"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Упражнения</a>
+  <a class="destination" href="Повтор.html#profile"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4.25"/><path d="M4.25 21v-1.6c0-3.1 3.1-5.2 7.75-5.2s7.75 2.1 7.75 5.2V21"/></svg>Профиль</a>
+</div>
+<dialog id="app" aria-label="Дневник тренировок"><div class="return"><button>← На главную</button></div><iframe title="Демо дневника"></iframe></dialog>
+</body></html>
