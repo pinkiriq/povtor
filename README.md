@@ -1,40 +1,64 @@
-# Повтор
+# Povtor
 
-Мобильный дневник силовых тренировок. В одном подходе можно записать одинаковое число повторов для обеих сторон или отдельно указать результат левой и правой.
+Povtor is a mobile-first strength training journal. Log a set once when both sides match, or record each side separately when they differ. For example, 10 dumbbell rows with your left arm and 8 with your right still count as one set. With a 20 kg dumbbell, that adds up to 360 kg of training volume.
 
-## Запуск
+## Try the demo
 
-Откройте [index.html](index.html) в браузере и нажмите «Открыть демо». Можно сразу открыть [дневник](Повтор.html). Сервер и установка зависимостей для запуска не нужны.
+Download or clone this repository. Open [index.html](index.html) in your browser and select the white demo button, or open the [workout journal](Повтор.html) directly. The interface is in Russian. Both pages work offline without a server or any dependencies.
 
-На телефоне доступны четыре раздела.
+The mobile app has four tabs.
 
-- **Лента** показывает примеры публикаций и позволяет сохранить упражнения в шаблон.
-- **Тренировка** сохраняет черновик, вес, повторы, время удержания и заметки.
-- **Упражнения** содержит 160 движений из 10 дисциплин. Поиск работает по названию, инвентарю и группе мышц.
-- **Профиль** показывает дневные показатели, личные рекорды и историю тренировок.
+- **Feed** — Browse sample posts and save exercise lists as workout templates.
+- **Workout** — Resume a draft, log weights, reps and timed holds, and add notes.
+- **Exercises** — Search 160 exercises across 10 disciplines by name, equipment or muscle group. Create your own variations.
+- **Profile** — Review daily metrics, personal records and workout history.
 
-При первом запуске дневник показывает примеры. Данные и настройки сохраняются в локальном хранилище браузера. Синхронизации и общей ленты между устройствами пока нет. При смене браузера или пути к файлу записи могут стать недоступны. Кнопка «Начать без примеров» удаляет и собственные записи в открытом демо.
+## Data and privacy
 
-## Проверка и сборка
+The demo starts with sample workouts. It saves your entries and preferences in browser storage when available. Posts and comments stay on your device. There is no account or cross-device sync.
 
-Выполните из корня проекта с установленным Node.js.
+Use the same browser and file path to keep accessing your entries. Clearing browser data can erase them.
+
+**Resetting the demo deletes your own entries as well as the samples.**
+
+## Development
+
+Run the following commands from the repository root with Node.js installed.
+
+### Run the tests
 
 ```sh
 node test.cjs
 ```
 
-Исходники главной страницы находятся в [landing](landing). После изменения шаблона, стилей или скриптов пересоберите главную страницу.
+The tests cover workout logging, left and right results, energy estimates, exercise IDs, discipline filters and navigation.
+
+### Build the landing page
+
+After editing the [HTML template](landing/page.html), [styles](landing/style.css) or [scripts](landing/site.js), rebuild `index.html`.
 
 ```sh
 node landing/build.cjs
 ```
 
-Чтобы собрать один HTML-файл со встроенным дневником, выполните
+To bundle the landing page and journal into one standalone HTML file, run the portable build.
 
 ```sh
 node landing/build.cjs --portable > Povtor-portable.html
 ```
 
-Дневник находится в `Повтор.html` и содержит собственную копию упражнений. В [Данные](Данные) лежит справочник в JSON, CSV и SQLite. Файлы справочника не содержат записей тренировок. После изменения JSON обновите каталог лендинга командой `node landing/catalog.cjs`, пересоберите главную страницу и проверьте соответствие данных дневника тестами.
+### Update the exercise catalog
 
-Шрифт Onest распространяется по [лицензии SIL Open Font License](landing/Onest-LICENSE.txt). Условия использования иконок приведены в конце файла дневника.
+The [exercise data directory](Данные) contains JSON, CSV and SQLite versions of the catalog. These files contain exercise definitions only. The [journal](Повтор.html) embeds its own copy.
+
+After editing the [JSON catalog](Данные/exercises.json), update the embedded journal data to match, then regenerate the landing page catalog, rebuild the page and run the tests.
+
+```sh
+node landing/catalog.cjs
+node landing/build.cjs
+node test.cjs
+```
+
+## Credits
+
+Onest is distributed under the [SIL Open Font License](landing/Onest-LICENSE.txt). The Lucide and Feather icon license notices appear at the end of the [journal source](Повтор.html).
